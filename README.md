@@ -2,6 +2,8 @@
 
 Onboarding demo where 2000 particles morph between shapes (rocket, bolt, heart) as you swipe, driven by scroll progress. Built with Expo, react-native-skia and Reanimated. All per-frame work runs on the UI thread.
 
+https://github.com/user-attachments/assets/48185215-0712-4c61-b374-41edf8318f89
+
 ## Run
 
 ```sh
